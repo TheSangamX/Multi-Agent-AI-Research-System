@@ -1,3 +1,6 @@
+# Secrets (API keys) - never commit this
+.env
+
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -8,5 +11,3 @@ wheels/
 
 # Virtual environments
 .venv
-
-.env

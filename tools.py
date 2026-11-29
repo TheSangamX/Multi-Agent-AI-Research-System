@@ -17,7 +17,7 @@ load_dotenv()
 tavily = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 
 MAX_SNIPPET_CHARS = 300    # length of each search snippet
-MAX_PAGE_CHARS = 3000      # limit page text so the LLM doesn't exceed token limits
+MAX_PAGE_CHARS = 1500      # limit page text so the LLM doesn't exceed token limits
 
 
 @tool
