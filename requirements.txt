@@ -1,0 +1,25 @@
+# LLM + Agents
+langchain
+langchain-core
+langchain-groq
+langgraph
+
+# Search
+tavily-python
+
+# Web scraping (Reader Agent)
+requests
+beautifulsoup4
+lxml
+
+# Structured output (Critic)
+pydantic
+
+# Environment variables
+python-dotenv
+
+# UI
+streamlit
+
+# Pretty terminal output
+rich

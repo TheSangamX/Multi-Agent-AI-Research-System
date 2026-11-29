@@ -1,0 +1,30 @@
+[project]
+name = "multi-agent-ai-research-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sangam Gupta", email = "thesangamx.dev@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "langchain>=1.5.2",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.24",
+    "lxml>=6.2.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "streamlit>=1.67.0",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+multi-agent-ai-research-system = "multi_agent_ai_research_system:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
