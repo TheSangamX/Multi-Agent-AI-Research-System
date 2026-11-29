@@ -4,6 +4,10 @@ A team of AI agents that researches any topic on the web, writes a structured re
 
 Enter a topic → agents search the web, read the best sources, write a report, score it, and rewrite it if the score is low.
 
+**🔗 Live demo:** [thesangamx-multi-agent-ai-research-system.streamlit.app](https://thesangamx-multi-agent-ai-research-system.streamlit.app)
+
+![App screenshot](assets/screenshot.png)
+
 ---
 
 ## ✨ Features
@@ -44,6 +48,14 @@ Rule: **if the LLM needs to decide → agent. If the task is fixed → chain.**
 
 ---
 
+## 📄 Sample output
+
+Example run for the topic **"Claude Fable 5.2"**: the critic scored the report **8/10**, so no rewrite was needed.
+
+👉 [View the full sample report (PDF)](assets/sample-report-claude-fable-5-2.pdf)
+
+---
+
 ## 🛠️ Tech stack
 
 - **LangChain** (`create_agent`, LCEL chains, tools)
@@ -59,6 +71,7 @@ Rule: **if the LLM needs to decide → agent. If the task is fixed → chain.**
 ## 📁 Project structure
 
 ```
+├── assets/         # screenshot and sample report
 ├── tools.py        # web_search and scrape_url tools
 ├── agents.py       # search agent, reader agent, writer chain, critic chain
 ├── pipeline.py     # runs all steps in order + feedback loop + rate-limit retry
@@ -107,6 +120,16 @@ python pipeline.py
 
 ---
 
+## ☁️ Deployment
+
+The app is deployed on **Streamlit Community Cloud**. API keys are added in the app's **Secrets** settings (not in the repo):
+```toml
+GROQ_API_KEY = "your_groq_key"
+TAVILY_API_KEY = "your_tavily_key"
+```
+
+---
+
 ## ⚠️ Notes on free-tier limits
 
 Groq's free tier has per-minute and per-day token limits for each model. To stay within them, this project:
@@ -124,6 +147,7 @@ If a model's daily limit is reached, change `AGENT_MODEL_NAME` / `WRITER_MODEL_N
 - Export the report as PDF
 - Run search and reading for multiple sub-questions in parallel
 - Add source credibility scoring
+- Handle people with the same name (entity disambiguation) when researching a person
 
 ---
 
