@@ -5,6 +5,8 @@ Run:
     streamlit run app.py
 """
 
+from pathlib import Path
+
 import streamlit as st
 
 from pipeline import run_research
@@ -26,6 +28,13 @@ with st.sidebar:
 5. **🔁 Feedback loop:** if the score is below 7, the report is rewritten once
 """
     )
+
+    # Architecture diagram (only shown if the image exists in the repo)
+    diagram = Path(__file__).parent / "assets" / "architecture.png"
+    if diagram.exists():
+        with st.expander("🧠 Architecture diagram"):
+            st.image(str(diagram), width="stretch")
+
     st.divider()
     st.caption("Built with LangChain, Groq (gpt-oss), Tavily and Streamlit")
 

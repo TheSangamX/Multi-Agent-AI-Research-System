@@ -35,6 +35,10 @@ flowchart LR
     G --> E
 ```
 
+**Detailed architecture** (which file does what, and how data moves between them):
+
+![Architecture diagram](assets/architecture.png)
+
 **Design choice: agents vs chains**
 
 | Step | Built with | Why |
@@ -71,7 +75,7 @@ Example run for the topic **"Claude Fable 5.2"**: the critic scored the report *
 ## 📁 Project structure
 
 ```
-├── assets/         # screenshot and sample report
+├── assets/         # screenshot, architecture diagram and sample report
 ├── tools.py        # web_search and scrape_url tools
 ├── agents.py       # search agent, reader agent, writer chain, critic chain
 ├── pipeline.py     # runs all steps in order + feedback loop + rate-limit retry
